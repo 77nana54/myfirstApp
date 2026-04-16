@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>로그인 - Welcome Back</title>
+    <meta name="description" content="로그인 페이지입니다. 계정에 접속하여 서비스를 이용하세요.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+
+    <main class="container">
+        <h1>Welcome Back</h1>
+        <p class="subtitle">계정에 로그인하여 계속하세요</p>
+
+        <form id="loginForm" onsubmit="handleLogin(event)">
+            <div class="form-group">
+                <label for="email">이메일 주소</label>
+                <input type="email" id="email" placeholder="name@company.com" required>
+            </div>
+            
+            <div class="form-group">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <label for="password">비밀번호</label>
+                    <a href="#" style="font-size: 0.75rem; color: var(--primary-color); text-decoration: none;">비밀번호 찾기</a>
+                </div>
+                <input type="password" id="password" placeholder="••••••••" required>
+            </div>
+
+            <div class="form-group" style="display: flex; align-items: center; gap: 0.5rem; margin-top: -0.5rem;">
+                <input type="checkbox" id="remember" style="width: auto;">
+                <label for="remember" style="margin-bottom: 0; cursor: pointer;">로그인 상태 유지</label>
+            </div>
+
+            <button type="submit" class="btn">로그인</button>
+        </form>
+
+        <div class="divider">Social Login</div>
+
+        <div class="social-login">
+            <button class="social-btn" title="Google로 로그인">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v8"></path><path d="M8 12h8"></path></svg>
+            </button>
+            <button class="social-btn" title="Github로 로그인">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+            </button>
+        </div>
+
+        <p class="footer-link">
+            계정이 없으신가요? <a href="signup.html">회원가입</a>
+        </p>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

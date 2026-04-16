@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>회원가입 - Create Account</title>
+    <meta name="description" content="회원가입 페이지입니다. 계정을 생성하고 모든 혜택을 누리세요.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+
+    <main class="container">
+        <h1>Create Account</h1>
+        <p class="subtitle">지금 시작하고 새로운 세상을 경험하세요</p>
+
+        <form id="signupForm" onsubmit="handleSignup(event)">
+            <div class="form-group">
+                <label for="name">이름</label>
+                <input type="text" id="name" placeholder="홍길동" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">이메일 주소</label>
+                <input type="email" id="email" placeholder="name@company.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">비밀번호</label>
+                <input type="password" id="password" placeholder="8자 이상의 비밀번호" required>
+            </div>
+
+            <div class="form-group" style="display: flex; align-items: flex-start; gap: 0.5rem;">
+                <input type="checkbox" id="terms" style="width: auto; margin-top: 0.25rem;" required>
+                <label for="terms" style="margin-bottom: 0; cursor: pointer; line-height: 1.4;">
+                    <a href="#" style="color: var(--primary-color);">이용약관</a> 및 <a href="#"
+                        style="color: var(--primary-color);">개인정보 처리방침</a>에 동의합니다.
+                </label>
+            </div>
+
+            <button type="submit" class="btn">계정 생성하기</button>
+        </form>
+
+        <div class="divider">Social Register</div>
+
+        <div class="social-login">
+            <button class="social-btn" title="Google로 시작">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="M12 8v8"></path>
+                    <path d="M8 12h8"></path>
+                </svg>
+            </button>
+            <button class="social-btn" title="Github로 시작">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path
+                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                    </path>
+                </svg>
+            </button>
+        </div>
+
+        <p class="footer-link">
+            이미 계정이 있으신가요? <a href="login.html">로그인</a>
+        </p>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>

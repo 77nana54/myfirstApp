@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Welcome</title>
+    <meta name="description" content="사용자 대시보드 페이지입니다.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="checkLogin()">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+
+    <main class="container" style="max-width: 600px;">
+        <div style="text-align: center; margin-bottom: 2rem;">
+            <div
+                style="width: 80px; height: 80px; background: var(--primary-color); border-radius: 50%; margin: 0 auto 1.5rem; display: flex; align-items: center; justify-content: center; font-size: 2rem; box-shadow: 0 0 20px rgba(99, 102, 241, 0.4);">
+                👋
+            </div>
+            <h1>안녕하세요, <span id="userName" style="background: linear-gradient(to right, #6366f1, #ec4899); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">사용자</span>님!</h1>
+            <p class="subtitle">오늘도 멋진 하루를 시작해보세요.</p>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 2.5rem 0;">
+            <div style="background: rgba(255, 255, 255, 0.03); padding: 1.5rem; border-radius: 16px; border: 1px solid var(--card-border);">
+                <h3 style="font-size: 0.875rem; color: var(--text-secondary); margin-bottom: 0.5rem;">활동 내역</h3>
+                <p style="font-size: 1.25rem; font-weight: 600;">최근 로그인 성공</p>
+            </div>
+            <div style="background: rgba(255, 255, 255, 0.03); padding: 1.5rem; border-radius: 16px; border: 1px solid var(--card-border);">
+                <h3 style="font-size: 0.875rem; color: var(--text-secondary); margin-bottom: 0.5rem;">시스템 상태</h3>
+                <p style="font-size: 1.25rem; font-weight: 600; color: #10b981;">● Online</p>
+            </div>
+        </div>
+
+        <div style="background: rgba(99, 102, 241, 0.1); border-left: 4px solid var(--primary-color); padding: 1rem; border-radius: 8px; margin-bottom: 2.5rem;">
+            <p style="font-size: 0.875rem; line-height: 1.5;">
+                <strong>안내:</strong> 현재 페이지는 LocalStorage를 통해 로그인 세션이 확인된 경우에만 접근이 가능합니다.
+            </p>
+        </div>
+
+        <button class="btn btn-secondary" onclick="handleLogout()">안전하게 로그아웃</button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
